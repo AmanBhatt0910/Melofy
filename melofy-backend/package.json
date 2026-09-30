@@ -9,8 +9,6 @@
     "dev": "set NODE_ENV=development&& nodemon server.js"
   },
   "dependencies": {
-    "@conventional-commits/parser": "^0.4.1",
-    "audio-buffer-utils": "^1.0.0",
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
@@ -18,16 +16,13 @@
     "fourier-transform": "^1.1.2",
     "mongoose": "^8.15.0",
     "multer": "^2.4.0",
-    "murmurhash3js": "^3.0.1",
-    "pitchfinder": "^2.3.0",
-    "web-audio-api": "^0.2.2"
+    "murmurhash3js": "^3.0.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
   },
   "overrides": {
-    "underscore": "1.12.1",
-    "form-data": "4.0.4",
+    "form-data": "4.0.6",
     "tar": "7.5.3"
   }
 }
